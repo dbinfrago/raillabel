@@ -35,7 +35,7 @@ If a file is too extensive for your use-case you can filter out certain parts of
         IncludeAttributesFilter({"color": "red"}),
     ])
 
-An overview of all available filters can be found [here](https://dsd-dbs.github.io/raillabel/code/raillabel.filter.html#module-raillabel.filter).
+An overview of all available filters can be found [here](https://dbinfrago.github.io/raillabel/code/raillabel.filter.html#module-raillabel.filter).
 
 If you then want to save your changes, then use
 

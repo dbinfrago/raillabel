@@ -17,9 +17,9 @@ our style guidelines outlined below.
 
 <!-- prettier-ignore -->
 [open an issue]:
-  https://github.com/DSD-DBS/raillabel/issues
+  https://github.com/dbinfrago/raillabel/issues
 [open a pull request]:
-  https://github.com/DSD-DBS/raillabel/pulls
+  https://github.com/dbinfrago/raillabel/pulls
 
 ## Developing
 

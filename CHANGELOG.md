@@ -101,7 +101,7 @@ New Major changes to RailLabel! Over the time two major use cases for this packa
 
 If you just want to work with out data, then you are in luck. You can just continue using this package with even more focus on your needs.
 
-If you are building raillabel scenes yourself or want to manipulate the data in a safe way, then the [raillabel_providerkit](https://github.com/DSD-DBS/raillabel-providerkit) is for you. All functionality you may be missing in this new raillabel version will be provided over there with even better APIs.
+If you are building raillabel scenes yourself or want to manipulate the data in a safe way, then the [raillabel_providerkit](https://github.com/dbinfrago/raillabel-providerkit) is for you. All functionality you may be missing in this new raillabel version will be provided over there with even better APIs.
 
 Functionality, that has been **moved** to the `raillabel_providerkit`:
 - loading annotations in formats other than raillabel itself
