@@ -34,8 +34,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/DSD-DBS/raillabel"
-Documentation = "https://dsd-dbs.github.io/raillabel"
+Homepage = "https://github.com/dbinfrago/raillabel"
+Documentation = "https://dbinfrago.github.io/raillabel"
 
 [project.optional-dependencies]
 docs = ["furo", "sphinx", "sphinx-copybutton", "tomli; python_version<'3.14'"]

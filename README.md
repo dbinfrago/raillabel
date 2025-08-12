@@ -6,8 +6,8 @@
 # RailLabel
 
 <!-- prettier-ignore -->
-![image](https://github.com/DSD-DBS/raillabel/actions/workflows/build-test-publish.yml/badge.svg)
-![image](https://github.com/DSD-DBS/raillabel/actions/workflows/lint.yml/badge.svg)
+![image](https://github.com/dbinfrago/raillabel/actions/workflows/build-test-publish.yml/badge.svg)
+![image](https://github.com/dbinfrago/raillabel/actions/workflows/lint.yml/badge.svg)
 
 A devkit for working with recorded and annotated train ride data from Deutsche Bahn.
 
@@ -17,7 +17,7 @@ You can install the latest released version directly from PyPI.
 pip install raillabel
 ```
 
-For the full documentation look at [the Github pages](https://dsd-dbs.github.io/raillabel).
+For the full documentation look at [the Github pages](https://dbinfrago.github.io/raillabel).
 
 # Examples
 
@@ -28,7 +28,7 @@ import raillabel
 scene = raillabel.load("path/to/annotation_file.json")
 ```
 
-This returns a [`raillabel.Scene`](https://dsd-dbs.github.io/raillabel/code/raillabel.html#raillabel.Scene), which is the root class for the annotations.
+This returns a [`raillabel.Scene`](https://dbinfrago.github.io/raillabel/code/raillabel.html#raillabel.Scene), which is the root class for the annotations.
 
 You can then extract information about the scene from the file
 ```python
@@ -58,14 +58,14 @@ cut_scene_with_only_red_trains = scene.filter([
     IncludeAttributesFilter({"color": "red"}),
 ])
 ```
-An overview of all available filters can be found [here](https://dsd-dbs.github.io/raillabel/code/raillabel.filter.html#module-raillabel.filter).
+An overview of all available filters can be found [here](https://dbinfrago.github.io/raillabel/code/raillabel.filter.html#module-raillabel.filter).
 
 If you then want to save your changes, then use
 ```python
 raillabel.save(cut_scene_with_only_red_trains, "/path/to/target.json")
 ```
 
-If you want to get a more practical understanding of the library, check out the [tutorial page](https://dsd-dbs.github.io/raillabel/tutorial).
+If you want to get a more practical understanding of the library, check out the [tutorial page](https://dbinfrago.github.io/raillabel/tutorial).
 
 # Contributing
 
@@ -73,7 +73,7 @@ To set up a development environment, clone the project and install it into a
 virtual environment.
 
 ```zsh
-git clone https://github.com/DSD-DBS/raillabel
+git clone https://github.com/dbinfrago/raillabel
 cd raillabel
 python -m venv .venv
 
