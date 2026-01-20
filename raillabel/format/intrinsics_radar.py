@@ -24,7 +24,7 @@ class IntrinsicsRadar:
 
     @classmethod
     def from_json(cls, json: JSONIntrinsicsRadar) -> IntrinsicsRadar:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return IntrinsicsRadar(
             resolution_px_per_m=json.resolution_px_per_m,
             width_px=json.width_px,

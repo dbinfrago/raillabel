@@ -45,7 +45,7 @@ class Frame:
 
     @classmethod
     def from_json(cls, json: JSONFrame) -> Frame:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Frame(
             timestamp=_timestamp_from_dict(json.frame_properties),
             sensors=_sensors_from_dict(json.frame_properties),

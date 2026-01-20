@@ -22,7 +22,7 @@ class SensorReference:
 
     @classmethod
     def from_json(cls, json: JSONStreamSync) -> SensorReference:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return SensorReference(
             timestamp=Decimal(json.stream_properties.sync.timestamp),
             uri=json.uri,

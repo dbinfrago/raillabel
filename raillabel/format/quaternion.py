@@ -24,7 +24,7 @@ class Quaternion:
 
     @classmethod
     def from_json(cls, json: tuple[float, float, float, float]) -> Quaternion:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Quaternion(x=json[0], y=json[1], z=json[2], w=json[3])
 
     def to_json(self) -> tuple[float, float, float, float]:

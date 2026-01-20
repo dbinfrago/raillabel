@@ -32,7 +32,7 @@ class IntrinsicsPinhole:
 
     @classmethod
     def from_json(cls, json: JSONIntrinsicsPinhole) -> IntrinsicsPinhole:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return IntrinsicsPinhole(
             camera_matrix=json.camera_matrix,
             distortion=json.distortion_coeffs,

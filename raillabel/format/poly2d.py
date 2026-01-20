@@ -34,7 +34,7 @@ class Poly2d:
 
     @classmethod
     def from_json(cls, json: JSONPoly2d, object_id: UUID) -> Poly2d:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Poly2d(
             points=[
                 Point2d(x=float(json.val[i]), y=float(json.val[i + 1]))

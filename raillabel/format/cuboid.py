@@ -39,7 +39,7 @@ class Cuboid:
 
     @classmethod
     def from_json(cls, json: JSONCuboid, object_id: UUID) -> Cuboid:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Cuboid(
             pos=Point3d.from_json((json.val[0], json.val[1], json.val[2])),
             quat=Quaternion.from_json((json.val[3], json.val[4], json.val[5], json.val[6])),

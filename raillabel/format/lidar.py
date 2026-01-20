@@ -17,7 +17,7 @@ class Lidar(_SensorWithoutIntrinsics):
     def from_json(
         cls, json_stream: JSONStreamOther, json_coordinate_system: JSONCoordinateSystem
     ) -> Lidar:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Lidar(
             extrinsics=_extrinsics_from_json(json_coordinate_system.pose_wrt_parent),
             uri=json_stream.uri,

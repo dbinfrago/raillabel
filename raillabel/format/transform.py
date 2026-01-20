@@ -23,7 +23,7 @@ class Transform:
 
     @classmethod
     def from_json(cls, json: JSONTransformData) -> Transform:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Transform(
             pos=Point3d.from_json(json.translation),
             quat=Quaternion.from_json(json.quaternion),

@@ -29,7 +29,7 @@ class Seg3d:
 
     @classmethod
     def from_json(cls, json: JSONVec, object_id: UUID) -> Seg3d:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Seg3d(
             point_ids=[int(point_id) for point_id in json.val],
             object_id=object_id,

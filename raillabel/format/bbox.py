@@ -34,7 +34,7 @@ class Bbox:
 
     @classmethod
     def from_json(cls, json: JSONBbox, object_id: UUID) -> Bbox:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Bbox(
             pos=Point2d.from_json((json.val[0], json.val[1])),
             size=Size2d.from_json((json.val[2], json.val[3])),
