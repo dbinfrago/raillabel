@@ -167,3 +167,4 @@ cython_debug/
 playground/
 scripts/
 tests/__test_assets__/openlabel_v1_short.json
+.github/instructions.md

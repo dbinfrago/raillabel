@@ -3,15 +3,16 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from typing import ClassVar
 
 from raillabel.json_format import (
     JSONCoordinateSystem,
     JSONStreamCamera,
     JSONStreamCameraProperties,
-    JSONTransformData,
 )
 
+from ._sensor_without_intrinsics import _extrinsics_from_json
 from .intrinsics_pinhole import IntrinsicsPinhole
 from .transform import Transform
 
@@ -32,13 +33,13 @@ class Camera:
     description: str | None = None
     "Additional information about the sensor."
 
-    TYPE: str = "camera"
+    TYPE: ClassVar[str] = "camera"
 
     @classmethod
     def from_json(
         cls, json_stream: JSONStreamCamera, json_coordinate_system: JSONCoordinateSystem
     ) -> Camera:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Camera(
             intrinsics=IntrinsicsPinhole.from_json(json_stream.stream_properties.intrinsics_pinhole),
             extrinsics=_extrinsics_from_json(json_coordinate_system.pose_wrt_parent),
@@ -63,9 +64,3 @@ class Camera:
                 pose_wrt_parent=self.extrinsics.to_json() if self.extrinsics is not None else None,
             ),
         )
-
-
-def _extrinsics_from_json(json_transform: JSONTransformData | None) -> Transform | None:
-    if json_transform is None:
-        return None
-    return Transform.from_json(json_transform)

@@ -26,13 +26,13 @@ class IncludeAttributesFilter(_AnnotationLevelFilter):
         self, _: UUID, annotation: Bbox | Cuboid | Poly2d | Poly3d | Seg3d, __: Scene
     ) -> bool:
         """Assess if an annotation passes this filter."""
-        for attribute_name, attribute_value in annotation.attributes.items():
-            if attribute_name not in self.attributes:
+        for attribute_name, attribute_value in self.attributes.items():
+            if attribute_name not in annotation.attributes:
                 return False
 
             if (
-                self.attributes[attribute_name] is not None
-                and attribute_value != self.attributes[attribute_name]
+                attribute_value is not None
+                and annotation.attributes[attribute_name] != attribute_value
             ):
                 return False
 
