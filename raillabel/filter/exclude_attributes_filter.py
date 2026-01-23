@@ -25,14 +25,7 @@ class ExcludeAttributesFilter(_AnnotationLevelFilter):
     def passes_filter(
         self, _: UUID, annotation: Bbox | Cuboid | Poly2d | Poly3d | Seg3d, __: Scene
     ) -> bool:
-        """Assess if an annotation passes this filter.
-
-        For each (required_attribute_name, required_attribute_value) in the filter:
-        - First, check if the annotation contains the required attribute name.
-        - If required_attribute_value is None, only presence of the key is required.
-        - Otherwise, the annotation's attribute value must exactly match
-           the required_attribute_value to pass the filter.
-        """
+        """Assess if an annotation passes this filter."""
         for required_attribute_name, required_attribute_value in self.attributes.items():
             if required_attribute_value is None:
                 if required_attribute_name in annotation.attributes:
