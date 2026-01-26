@@ -32,7 +32,6 @@ __all__ = [
     "Bbox",
     "Camera",
     "Cuboid",
-    "ElementDataPointer",
     "Frame",
     "FrameInterval",
     "GpsImu",

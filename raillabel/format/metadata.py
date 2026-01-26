@@ -38,7 +38,7 @@ class Metadata:
 
     @classmethod
     def from_json(cls, json: JSONMetadata) -> Metadata:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         metadata = Metadata(
             schema_version=json.schema_version,
             name=json.name,

@@ -29,7 +29,7 @@ class Object:
 
     @classmethod
     def from_json(cls, json: JSONObject) -> Object:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return Object(
             name=json.name,
             type=json.type,

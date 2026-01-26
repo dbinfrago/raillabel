@@ -20,7 +20,7 @@ class FrameInterval:
 
     @classmethod
     def from_json(cls, json: JSONFrameInterval) -> FrameInterval:
-        """Construct an instant of this class from RailLabel JSON data."""
+        """Construct an instance of this class from RailLabel JSON data."""
         return FrameInterval(
             start=json.frame_start,
             end=json.frame_end,
